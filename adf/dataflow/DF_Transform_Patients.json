@@ -67,6 +67,7 @@
 				"     format: 'parquet',",
 				"     fileSystem: 'processed',",
 				"     folderPath: 'patients',",
+				"     truncate: true,",
 				"     partitionFileNames:['patients_clean'],",
 				"     umask: 0022,",
 				"     preCommands: [],",
