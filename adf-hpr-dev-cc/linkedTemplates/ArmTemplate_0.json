@@ -197,12 +197,14 @@
 						"     format: 'parquet',",
 						"     fileSystem: 'processed',",
 						"     folderPath: 'patients',",
+						"     truncate: true,",
 						"     partitionFileNames:['patients_clean'],",
 						"     umask: 0022,",
 						"     preCommands: [],",
 						"     postCommands: [],",
 						"     skipDuplicateMapInputs: true,",
-						"     skipDuplicateMapOutputs: true) ~> sink1"
+						"     skipDuplicateMapOutputs: true,",
+						"     partitionBy('hash', 1)) ~> sink1"
 					]
 				}
 			},
